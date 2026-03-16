@@ -1,2 +1,1 @@
-# Application
-to delete after playing around
+## Application for Developer B (Updated)
